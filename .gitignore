@@ -1,0 +1,6 @@
+.env
+youtube_credentials.json
+youtube_token.pickle
+output/
+__pycache__/
+*.pickle
